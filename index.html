@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cơm Thố Sinh Viên - Ngon Bổ Rẻ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Thanh điều hướng -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">🍚 CƠM THỐ ĐẠI NAM</a>
+            <nav class="nav">
+                <a href="#home">Trang chủ</a>
+                <a href="#menu">Thực đơn</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#contact">Liên hệ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner chính -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Cơm Thố Nóng Hổi - Đậm Vị Quê Nhà</h1>
+            <p>Phục vụ tận tâm cho sinh viên với mức giá cực kỳ hạt dẻ chỉ từ 25.000đ!</p>
+            <a href="#menu" class="btn">Xem Thực Đơn Ngay</a>
+        </div>
+    </section>
+
+    <!-- Thực đơn -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Thực Đơn Nổi Bật</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500&q=80" alt="Cơm thố gà nướng">
+                    <div class="card-body">
+                        <h3>Cơm Thố Gà Nướng Mật Ong</h3>
+                        <p>Gà đùi nướng mật ong thơm lừng ăn kèm cơm cháy giòn rụm và dưa góp.</p>
+                        <span class="price">35.000đ</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80" alt="Cơm thố xá xíu">
+                    <div class="card-body">
+                        <h3>Cơm Thố Thịt Xá Xíu</h3>
+                        <p>Thịt xá xíu mềm ngọt chuẩn vị truyền thống, kèm trứng ốp la và canh rau.</p>
+                        <span class="price">30.000đ</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Cơm thố bò xào">
+                    <div class="card-body">
+                        <h3>Cơm Thố Bò Xào Tiêu Đen</h3>
+                        <p>Thịt bò tươi xào sốt tiêu đen đậm đà, đầy đủ dinh dưỡng cho buổi học.</p>
+                        <span class="price">40.000đ</span>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Cơm thố sườn nướng">
+                    <div class="card-body">
+                        <h3>Cơm Thố Sườn Nướng</h3>
+                        <p>Sườn cốt lết tẩm ướp gia vị đậm đà, nướng than hoa thơm phức.</p>
+                        <span class="price">35.000đ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Giới thiệu -->
+    <section id="about" class="about-section">
+        <div class="container about-content">
+            <h2 class="section-title">Về Quán Cơm Thố Đại Nam</h2>
+            <p>Được thành lập với mong muốn mang đến những bữa ăn nóng hổi, đảm bảo vệ sinh an toàn thực phẩm và phù hợp với túi tiền của các bạn sinh viên. Gạo dẻo thơm được nấu trực tiếp trong thố đất giữ nhiệt lâu, kết hợp cùng các món mặn chế biến mới mỗi ngày.</p>
+        </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Liên Hệ & Đặt Bàn</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Thông tin quán</h3>
+                    <p><strong>Địa chỉ:</strong> Số 1 Phố Xốm, Phú Lãm, Hà Đông, Hà Nội</p>
+                    <p><strong>Giờ mở cửa:</strong> 09:00 - 21:30 (Tất cả các ngày trong tuần)</p>
+                    <p><strong>Hotline:</strong> 0987.654.321</p>
+                </div>
+                <form class="contact-form" onsubmit="alert('Cảm ơn bạn đã gửi thông tin! Quán sẽ liên hệ lại sớm.'); return false;">
+                    <input type="text" placeholder="Họ và tên của bạn" required>
+                    <input type="tel" placeholder="Số điện thoại" required>
+                    <textarea rows="4" placeholder="Ghi chú món ăn hoặc lời nhắn..." required></textarea>
+                    <button type="submit" class="btn">Gửi Thông Tin</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chân trang -->
+    <footer class="footer">
+        <p>&copy; 2026 Cơm Thố Đại Nam - Bài tập lớn học phần FIT4014</p>
+    </footer>
+</body>
+</html>
