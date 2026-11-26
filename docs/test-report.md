@@ -81,12 +81,12 @@
 
 | Mã lỗi | Trạng thái | Thay đổi | Commit | Ảnh sau sửa |
 |--------|-----------|---------|--------|-------------|
-| L1 | ✅ Đã sửa | Đổi `.price` color sang `#c0392b` (contrast 5.08:1) | [xem git log] | [Chưa kiểm tra - SV tự chụp] |
-| L2 | ✅ Đã sửa | Thêm `<label for>` + `id` cho 3 trường form | [xem git log] | [Chưa kiểm tra - SV tự chụp] |
-| L3 | ✅ Đã sửa | Thêm `scroll-padding-top: 60px` vào `html` | [xem git log] | [Chưa kiểm tra - SV tự chụp] |
-| L4 | ✅ Đã sửa | Thêm `:focus-visible` outline 3px offset | [xem git log] | [Chưa kiểm tra - SV tự chụp] |
-| L5 | ✅ Đã sửa | Đổi `.btn` background sang `#c0392b` hover `#a93226` | [xem git log] | [Chưa kiểm tra - SV tự chụp] |
-| L6 | ✅ Đã sửa | Tải ảnh về `images/`, đổi src tương đối | [xem git log] | [Chưa kiểm tra - SV tự chụp] |
+| L1 | ✅ Đã sửa | Đổi `.price` color sang `#c0392b` (contrast 5.08:1) | `3ada9c0` | [Chưa kiểm tra - SV tự chụp `-sau-sua.png`] |
+| L2 | ✅ Đã sửa | Thêm `<label for>` + `id` cho 3 trường form | `3ada9c0` | [Chưa kiểm tra - SV tự chụp `-sau-sua.png`] |
+| L3 | ✅ Đã sửa | Thêm `scroll-padding-top: calc(68px)` vào `html` | `3ada9c0` | [Chưa kiểm tra - SV tự chụp `-sau-sua.png`] |
+| L4 | ✅ Đã sửa | Thêm `:focus-visible` outline 3px offset toàn cục | `3ada9c0` | [Chưa kiểm tra - SV tự chụp `-sau-sua.png`] |
+| L5 | ✅ Đã sửa | Đổi `.btn` background sang `#c0392b` hover `#a93226` | `3ada9c0` | [Chưa kiểm tra - SV tự chụp `-sau-sua.png`] |
+| L6 | ✅ Đã sửa | Tải 5 ảnh về `images/`, đổi src tương đối | `3ada9c0` | [Chưa kiểm tra - SV tự chụp `-sau-sua.png`] |
 
 ---
 
