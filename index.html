@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cơm Thố Sinh Viên - Ngon Bổ Rẻ</title>
+    <meta name="description" content="Cơm Thố Đại Nam - Cơm thố nóng hổi, đậm vị quê nhà, giá sinh viên từ 25.000đ tại Hà Đông, Hà Nội.">
+    <title>Cơm Thố Đại Nam - Ngon Bổ Rẻ</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -11,7 +12,7 @@
     <header class="header">
         <div class="container nav-container">
             <a href="#home" class="logo">🍚 CƠM THỐ ĐẠI NAM</a>
-            <nav class="nav">
+            <nav class="nav" aria-label="Điều hướng chính">
                 <a href="#home">Trang chủ</a>
                 <a href="#menu">Thực đơn</a>
                 <a href="#about">Giới thiệu</a>
@@ -20,88 +21,129 @@
         </div>
     </header>
 
-    <!-- Banner chính -->
-    <section id="home" class="hero">
-        <div class="container hero-content">
-            <h1>Cơm Thố Nóng Hổi - Đậm Vị Quê Nhà</h1>
-            <p>Phục vụ tận tâm cho sinh viên với mức giá cực kỳ hạt dẻ chỉ từ 25.000đ!</p>
-            <a href="#menu" class="btn">Xem Thực Đơn Ngay</a>
-        </div>
-    </section>
+    <main>
+        <!-- Banner chính -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>Cơm Thố Nóng Hổi – Đậm Vị Quê Nhà</h1>
+                <p>Phục vụ tận tâm cho sinh viên với mức giá cực kỳ hạt dẻ chỉ từ 25.000đ!</p>
+                <a href="#menu" class="btn">Xem Thực Đơn Ngay</a>
+            </div>
+        </section>
 
-    <!-- Thực đơn -->
-    <section id="menu" class="menu-section">
-        <div class="container">
-            <h2 class="section-title">Thực Đơn Nổi Bật</h2>
-            <div class="menu-grid">
-                <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=500&q=80" alt="Cơm thố gà nướng">
-                    <div class="card-body">
-                        <h3>Cơm Thố Gà Nướng Mật Ong</h3>
-                        <p>Gà đùi nướng mật ong thơm lừng ăn kèm cơm cháy giòn rụm và dưa góp.</p>
-                        <span class="price">35.000đ</span>
-                    </div>
-                </div>
-                <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500&q=80" alt="Cơm thố xá xíu">
-                    <div class="card-body">
-                        <h3>Cơm Thố Thịt Xá Xíu</h3>
-                        <p>Thịt xá xíu mềm ngọt chuẩn vị truyền thống, kèm trứng ốp la và canh rau.</p>
-                        <span class="price">30.000đ</span>
-                    </div>
-                </div>
-                <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Cơm thố bò xào">
-                    <div class="card-body">
-                        <h3>Cơm Thố Bò Xào Tiêu Đen</h3>
-                        <p>Thịt bò tươi xào sốt tiêu đen đậm đà, đầy đủ dinh dưỡng cho buổi học.</p>
-                        <span class="price">40.000đ</span>
-                    </div>
-                </div>
-                <div class="menu-card">
-                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80" alt="Cơm thố sườn nướng">
-                    <div class="card-body">
-                        <h3>Cơm Thố Sườn Nướng</h3>
-                        <p>Sườn cốt lết tẩm ướp gia vị đậm đà, nướng than hoa thơm phức.</p>
-                        <span class="price">35.000đ</span>
-                    </div>
+        <!-- Thực đơn -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-title">Thực Đơn Nổi Bật</h2>
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <img src="images/ga-nuong.jpg" alt="Cơm thố gà nướng mật ong, gà đùi vàng óng trên nền cơm trắng" loading="lazy">
+                        <div class="card-body">
+                            <h3>Cơm Thố Gà Nướng Mật Ong</h3>
+                            <p>Gà đùi nướng mật ong thơm lừng ăn kèm cơm cháy giòn rụm và dưa góp.</p>
+                            <span class="price" aria-label="Giá: 35.000 đồng">35.000đ</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/xa-xiu.jpg" alt="Cơm thố thịt xá xíu màu đỏ hồng, kèm trứng ốp la" loading="lazy">
+                        <div class="card-body">
+                            <h3>Cơm Thố Thịt Xá Xíu</h3>
+                            <p>Thịt xá xíu mềm ngọt chuẩn vị truyền thống, kèm trứng ốp la và canh rau.</p>
+                            <span class="price" aria-label="Giá: 30.000 đồng">30.000đ</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/bo-xao.jpg" alt="Cơm thố bò xào tiêu đen, thịt bò tươi màu nâu đậm trên đĩa" loading="lazy">
+                        <div class="card-body">
+                            <h3>Cơm Thố Bò Xào Tiêu Đen</h3>
+                            <p>Thịt bò tươi xào sốt tiêu đen đậm đà, đầy đủ dinh dưỡng cho buổi học.</p>
+                            <span class="price" aria-label="Giá: 40.000 đồng">40.000đ</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <img src="images/suon-nuong.jpg" alt="Cơm thố sườn nướng than hoa, miếng sườn vàng nâu hấp dẫn" loading="lazy">
+                        <div class="card-body">
+                            <h3>Cơm Thố Sườn Nướng</h3>
+                            <p>Sườn cốt lết tẩm ướp gia vị đậm đà, nướng than hoa thơm phức.</p>
+                            <span class="price" aria-label="Giá: 35.000 đồng">35.000đ</span>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Giới thiệu -->
-    <section id="about" class="about-section">
-        <div class="container about-content">
-            <h2 class="section-title">Về Quán Cơm Thố Đại Nam</h2>
-            <p>Được thành lập với mong muốn mang đến những bữa ăn nóng hổi, đảm bảo vệ sinh an toàn thực phẩm và phù hợp với túi tiền của các bạn sinh viên. Gạo dẻo thơm được nấu trực tiếp trong thố đất giữ nhiệt lâu, kết hợp cùng các món mặn chế biến mới mỗi ngày.</p>
-        </div>
-    </section>
-
-    <!-- Liên hệ -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2 class="section-title">Liên Hệ & Đặt Bàn</h2>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <h3>Thông tin quán</h3>
-                    <p><strong>Địa chỉ:</strong> Số 1 Phố Xốm, Phú Lãm, Hà Đông, Hà Nội</p>
-                    <p><strong>Giờ mở cửa:</strong> 09:00 - 21:30 (Tất cả các ngày trong tuần)</p>
-                    <p><strong>Hotline:</strong> 0987.654.321</p>
-                </div>
-                <form class="contact-form" onsubmit="alert('Cảm ơn bạn đã gửi thông tin! Quán sẽ liên hệ lại sớm.'); return false;">
-                    <input type="text" placeholder="Họ và tên của bạn" required>
-                    <input type="tel" placeholder="Số điện thoại" required>
-                    <textarea rows="4" placeholder="Ghi chú món ăn hoặc lời nhắn..." required></textarea>
-                    <button type="submit" class="btn">Gửi Thông Tin</button>
-                </form>
+        <!-- Giới thiệu -->
+        <section id="about" class="about-section">
+            <div class="container about-content">
+                <h2 class="section-title">Về Quán Cơm Thố Đại Nam</h2>
+                <p>Được thành lập với mong muốn mang đến những bữa ăn nóng hổi, đảm bảo vệ sinh an toàn thực phẩm và phù hợp với túi tiền của các bạn sinh viên. Gạo dẻo thơm được nấu trực tiếp trong thố đất giữ nhiệt lâu, kết hợp cùng các món mặn chế biến mới mỗi ngày.</p>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Liên hệ -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Liên Hệ &amp; Đặt Bàn</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Thông tin quán</h3>
+                        <p><strong>Địa chỉ:</strong> Số 1 Phố Xốm, Phú Lãm, Hà Đông, Hà Nội</p>
+                        <p><strong>Giờ mở cửa:</strong> 09:00 – 21:30 (Tất cả các ngày trong tuần)</p>
+                        <p><strong>Hotline:</strong> <a href="tel:0987654321" class="phone-link">0987.654.321</a></p>
+                        <p class="contact-note">⚠️ Địa chỉ và hotline là dữ liệu mẫu cho bài tập.</p>
+                    </div>
+
+                    <!-- GĐ3 L2 fix: Thêm <label for> và id cho mọi trường -->
+                    <form
+                        class="contact-form"
+                        onsubmit="alert('Cảm ơn bạn đã gửi thông tin! Quán sẽ liên hệ lại sớm.'); return false;"
+                        aria-label="Form đặt bàn"
+                        novalidate
+                    >
+                        <div class="form-group">
+                            <label for="full-name">Họ và tên <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input
+                                type="text"
+                                id="full-name"
+                                name="full-name"
+                                placeholder="Nguyễn Văn A"
+                                required
+                                autocomplete="name"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="09xx.xxx.xxx"
+                                required
+                                autocomplete="tel"
+                                pattern="[0-9\.\-\+\s]{9,15}"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ghi chú món ăn hoặc lời nhắn <span class="required-mark" aria-hidden="true">*</span></label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="4"
+                                placeholder="VD: Đặt 2 cơm gà, 1 cơm sườn, đến lúc 11:30..."
+                                required
+                            ></textarea>
+                        </div>
+                        <button type="submit" class="btn">Gửi Thông Tin</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Chân trang -->
     <footer class="footer">
-        <p>&copy; 2026 Cơm Thố Đại Nam - Bài tập lớn học phần FIT4014</p>
+        <p>&copy; 2026 Cơm Thố Đại Nam – Bài tập lớn học phần FIT4014</p>
+        <p class="footer-version">Phiên bản: v1.0.0</p>
     </footer>
 </body>
 </html>
