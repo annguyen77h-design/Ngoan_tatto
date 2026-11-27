@@ -87,7 +87,10 @@ Sau khi push thành công:
 1. Vào repository trên GitHub → chọn **Settings** → **Pages**.
 2. Tại mục **Build and deployment**, chọn **Source: Deploy from a branch**.
 3. Chọn nhánh `main`, thư mục `/ (root)` → nhấn **Save**.
-4. Đợi 1–3 phút để GitHub Actions hoàn tất build; URL công khai có dạng `https://<TEN_TAI_KHOAN>.github.io/<TEN_REPO>/`.
+4. Đợi 1–3 phút để GitHub Actions hoàn tất build; URL công khai: https://annguyen77h-design.github.io/Ngoan_tatto/
+
+- **Repository:** https://github.com/annguyen77h-design/Ngoan_tatto
+- **Website công khai:** https://annguyen77h-design.github.io/Ngoan_tatto/
 
 ---
 
@@ -96,10 +99,10 @@ Sau khi push thành công:
 1. Vào tab **Actions** trên GitHub → mở workflow **pages build and deployment** mới nhất và đối chiếu mã commit (SHA 7 ký tự đầu) với lệnh `git log -1 --oneline` trên máy.
 2. Mở URL GitHub Pages trong tab ẩn danh (hoặc nhấn `Ctrl + Shift + R` để bỏ qua cache trình duyệt).
 3. Kiểm tra cả 4 đường dẫn trên subpath:
-   - `https://<user>.github.io/<repo>/index.html`
-   - `https://<user>.github.io/<repo>/pages/portfolio.html`
-   - `https://<user>.github.io/<repo>/pages/process.html`
-   - `https://<user>.github.io/<repo>/pages/booking.html`
+   - `https://annguyen77h-design.github.io/Ngoan_tatto/index.html`
+   - `https://annguyen77h-design.github.io/Ngoan_tatto/pages/portfolio.html`
+   - `https://annguyen77h-design.github.io/Ngoan_tatto/pages/process.html`
+   - `https://annguyen77h-design.github.io/Ngoan_tatto/pages/booking.html`
 4. Mở **DevTools → Network** để chắc chắn không có tài nguyên nào trả về mã lỗi `404`.
 
 ---
