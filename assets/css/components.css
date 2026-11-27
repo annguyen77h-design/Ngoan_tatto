@@ -1,0 +1,414 @@
+/* ==========================================================================
+   Components: Buttons, Hero, Cards, Filters, Process Steps, Pricing, Forms
+   ========================================================================== */
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-block-size: 48px;
+  padding: var(--space-3) var(--space-6);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.btn--primary {
+  background-color: var(--color-accent);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background-color: var(--color-accent-hover);
+  color: #ffffff;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border-strong);
+}
+
+.btn--secondary:hover {
+  background-color: var(--color-surface-alt);
+  color: var(--color-text);
+}
+
+.btn--light {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: rgb(255 255 255 / 0.5);
+}
+
+.btn--light:hover {
+  background-color: rgb(255 255 255 / 0.12);
+  color: #ffffff;
+}
+
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* Hero Banner */
+.hero {
+  background-color: var(--color-ink-bg);
+  color: var(--color-text-on-dark);
+  padding-block: var(--space-12);
+  border-block-end: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.hero-content .eyebrow {
+  color: #f4a498;
+}
+
+.hero-content p {
+  color: var(--color-text-muted-on-dark);
+  font-size: var(--text-lg);
+  max-inline-size: 54ch;
+}
+
+.hero-visual {
+  background-color: var(--color-ink-surface);
+  border: 1px solid rgb(255 255 255 / 0.12);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-visual img {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-block-start: var(--space-8);
+  padding-block-start: var(--space-6);
+  border-block-start: 1px solid rgb(255 255 255 / 0.14);
+}
+
+.stat-value {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.stat-label {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted-on-dark);
+}
+
+/* Page Banner (các trang phụ) */
+.page-banner {
+  background-color: var(--color-ink-bg);
+  color: var(--color-text-on-dark);
+  padding-block: var(--space-12) var(--space-8);
+}
+
+.page-banner .eyebrow {
+  color: #f4a498;
+}
+
+.page-banner p {
+  color: var(--color-text-muted-on-dark);
+  max-inline-size: 62ch;
+  margin-block-end: 0;
+}
+
+/* Card Tác phẩm / Phong cách */
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.card > img {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background-color: var(--color-surface-alt);
+}
+
+.card-body {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  gap: var(--space-2);
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: var(--text-xs);
+  border-radius: var(--radius-pill);
+}
+
+.card-footer {
+  margin-block-start: auto;
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.price-tag {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* Filter Bar (Portfolio) */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block-end: var(--space-6);
+}
+
+.filter-btn {
+  min-block-size: 44px;
+  padding: var(--space-2) var(--space-4);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.filter-btn:hover {
+  background-color: var(--color-surface-alt);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border-color: var(--color-accent);
+}
+
+.card[hidden] {
+  display: none;
+}
+
+/* Quy trình xăm (Process Steps) */
+.process-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--space-6);
+}
+
+.process-step {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.step-num {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  margin-block-end: var(--space-3);
+}
+
+/* Bảng giá & Cam kết */
+.table-wrap {
+  overflow-x: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.pricing-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  text-align: start;
+}
+
+.pricing-table caption {
+  padding: var(--space-4);
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  text-align: start;
+  border-block-end: 1px solid var(--color-border);
+}
+
+.pricing-table th,
+.pricing-table td {
+  padding: var(--space-4);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.pricing-table th {
+  background-color: var(--color-surface-alt);
+  font-weight: 700;
+}
+
+.pricing-table tbody tr:last-child td {
+  border-block-end: 0;
+}
+
+/* Info Box & Hygiene Commitment */
+.info-panel {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-inline-start: 4px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.check-list {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: var(--space-2);
+}
+
+/* Form đặt lịch (Booking Form) */
+.booking-form {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-block-end: var(--space-4);
+}
+
+.form-field label {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.req-mark {
+  color: var(--color-accent);
+}
+
+.field-hint {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  font: inherit;
+  font-size: max(1rem, 1em);
+  min-block-size: 48px;
+  padding: var(--space-3);
+  color: var(--color-text);
+  background-color: #ffffff;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  inline-size: 100%;
+}
+
+.form-field textarea {
+  min-block-size: 7.5rem;
+  resize: vertical;
+}
+
+.form-field input:user-invalid,
+.form-field select:user-invalid,
+.form-field textarea:user-invalid,
+.form-field [aria-invalid="true"] {
+  border-color: var(--color-error);
+  background-color: var(--color-error-bg);
+}
+
+.field-error {
+  font-size: var(--text-xs);
+  color: var(--color-error);
+  font-weight: 600;
+  min-block-size: 1.1em;
+}
+
+.form-status {
+  margin-block-start: var(--space-4);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  display: none;
+}
+
+.form-status.is-visible {
+  display: block;
+}
+
+.form-status--success {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid var(--color-success);
+}
+
+.form-status--error {
+  background-color: var(--color-error-bg);
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+}

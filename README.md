@@ -1,137 +1,111 @@
-# Website Cơm Thố Đại Nam
+# Ngoạn — Portfolio & Giới thiệu nghệ thuật xăm hình
 
 > **Học phần:** FIT4014 – Thiết kế web và triển khai hệ thống phần mềm  
-> **Trường:** Đại học Đại Nam | **GV:** ThS. Lê Thái Bảo  
-> **Phiên bản:** v1.0.0  
-> **Ngày tạo:** 2026-11-26
+> **Trường:** Đại học Đại Nam | **Giảng viên:** ThS. Lê Thái Bảo  
+> **Bài tập lớn:** A3 — Xây dựng & triển khai website tĩnh HTML5/CSS3  
+> **Phiên bản:** `v1.0.0`
 
 ---
 
-## Mục tiêu
+## 1. Mục tiêu dự án
 
-Website tĩnh HTML5/CSS3 giới thiệu quán **Cơm Thố Đại Nam** – phục vụ sinh viên với các món cơm thố nóng hổi, giá bình dân. Website cho phép người xem:
+Website tĩnh giới thiệu studio nghệ thuật xăm hình thủ công **Ngoạn**, hướng tới khách hàng tìm hiểu phong cách thiết kế, quy trình vô trùng, bảng giá tham khảo và gửi yêu cầu đặt lịch tư vấn trên cả điện thoại lẫn máy tính.
 
-- Duyệt thực đơn và xem giá (R1)
-- Biết địa chỉ và giờ mở cửa (R2)
-- Liên hệ / đặt bàn qua form (R3)
-- Điều hướng nhanh giữa các mục (R4)
-- Xem tốt trên mọi màn hình (R5)
+- **R1:** Xem danh mục tác phẩm theo từng phong cách (`Fine-line`, `Blackwork`, `Á Đông`, `Botanical`, `Hình học`), thông số kích thước và mức giá tham khảo.
+- **R2:** Nắm rõ quy trình thực hiện 5 bước, bảng giá theo kích thước, cam kết vệ sinh y tế, hướng dẫn chăm sóc sau xăm và điều hướng mượt giữa 4 trang.
+- **R3:** Gửi yêu cầu đặt lịch tư vấn qua biểu mẫu có kiểm tra hợp lệ, truy cập và thao tác thuận tiện trên màn hình hẹp (`<= 768px`) lẫn màn hình rộng (`>= 1200px`).
 
 ---
 
-## Cấu trúc thư mục
+## 2. Cấu trúc thư mục
 
+```text
+/
+├── index.html                  ← Trang chủ (Hero, tác phẩm nổi bật, tóm tắt quy trình, CTA đặt lịch)
+├── README.md                   ← Tài liệu tổng quan & hướng dẫn chạy/deploy
+├── pages/
+│   ├── portfolio.html          ← Danh mục 6 tác phẩm & bộ lọc theo phong cách
+│   ├── process.html            ← Quy trình 5 bước, bảng giá tham khảo, cam kết & chăm sóc sau xăm
+│   └── booking.html            ← Thông tin liên hệ studio & form đặt lịch tư vấn
+├── assets/
+│   ├── css/
+│   │   ├── tokens.css          ← Design tokens (màu sắc, typography, spacing, shadow)
+│   │   ├── base.css            ← Reset, skip-link, focus-visible, kiểu chữ cơ bản
+│   │   ├── layout.css          ← Container, header/nav, footer, hệ thống lưới
+│   │   ├── components.css      ← Hero, card, filter pills, bảng giá, quy trình, form
+│   │   └── responsive.css      ← Media queries (<= 768px, >= 1200px, coarse pointer, reduced motion)
+│   ├── images/                 ← Minh họa SVG vector tự tạo (không phụ thuộc link ngoài)
+│   │   ├── hero-ink.svg
+│   │   ├── art-blackwork.svg
+│   │   ├── art-fineline.svg
+│   │   ├── art-oriental.svg
+│   │   ├── art-botanical.svg
+│   │   ├── art-geometric.svg
+│   │   └── art-minimal.svg
+│   └── js/
+│       └── main.js             ← Menu mobile toggle, lọc portfolio, kiểm tra form đặt lịch
+└── docs/
+    ├── architecture.md         ← Tài liệu kiến trúc mã nguồn & quyết định kỹ thuật
+    ├── release-notes.md        ← Ghi chú phát hành phiên bản v1.0.0
+    └── AI_LOG.md               ← Nhật ký khai báo các hạng mục có AI hỗ trợ
 ```
-Thiet_Ke_Web/
-├── index.html              ← Trang chính duy nhất (single-page)
-├── README.md               ← File này
-├── AI_LOG.md               ← Nhật ký AI hỗ trợ
-├── RELEASE_NOTES.md        ← Ghi chú phiên bản
-│
-├── css/
-│   └── style.css           ← CSS3: variables, layout, components, responsive
-│
-├── images/                 ← Ảnh tải về nội bộ (từ Unsplash)
-│   ├── hero-bg.jpg         ← Ảnh nền hero banner
-│   ├── ga-nuong.jpg        ← Món gà nướng mật ong
-│   ├── xa-xiu.jpg          ← Món xá xíu
-│   ├── bo-xao.jpg          ← Món bò xào tiêu đen
-│   └── suon-nuong.jpg      ← Món sườn nướng
-│
-└── docs/                   ← Tài liệu dự án
-    ├── requirements.md     ← Yêu cầu R1-R5 + so sánh phương án
-    ├── wireframes.md       ← Wireframe ASCII + sơ đồ thư mục
-    ├── design-decisions.md ← Bảng quyết định thiết kế
-    ├── test-report.md      ← Báo cáo kiểm thử
-    ├── SOURCES.md          ← Nguồn ảnh, giấy phép
-    ├── BAO_CAO_A3.md       ← Báo cáo đầy đủ A3
-    └── screenshots/        ← Ảnh chụp minh chứng
-```
 
 ---
 
-## Hướng dẫn Mở / Chạy Local
+## 3. Hướng dẫn mở & chạy local
 
-### Cách đơn giản nhất
+### Cách 1: Mở trực tiếp từ hệ thống tệp
+1. Tải hoặc giải nén thư mục dự án về máy.
+2. Nhấp đúp vào `index.html` để mở bằng trình duyệt (Chrome, Edge, Firefox...).
+3. Toàn bộ liên kết và tài nguyên sử dụng đường dẫn tương đối (`assets/...`, `pages/...`, `../assets/...`), hoạt động độc lập không cần máy chủ.
 
-1. Tải toàn bộ thư mục về máy
-2. Mở file `index.html` bằng trình duyệt (Chrome, Edge, Firefox...)
-3. Không cần server, không cần cài thêm gì
-
-### Dùng Live Server (VS Code – khuyến nghị)
-
-1. Cài extension **Live Server** trong VS Code
-2. Mở thư mục dự án → Click chuột phải `index.html` → **Open with Live Server**
-3. Trình duyệt tự mở tại `http://127.0.0.1:5500`
+### Cách 2: Chạy qua Live Server (khuyến nghị khi kiểm thử)
+1. Mở thư mục dự án trong **VS Code**.
+2. Cài đặt extension **Live Server** (Ritwick Dey).
+3. Nhấp chuột phải vào `index.html` → chọn **Open with Live Server**.
 
 ---
 
-## Triển khai GitHub Pages
-
-**Repository:** [DÁN URL SAU KHI DEPLOY]  
-**URL công khai:** [DÁN URL SAU KHI DEPLOY]
-
-### Các bước deploy:
+## 4. Hướng dẫn đẩy lên GitHub & bật GitHub Pages
 
 ```bash
-# 1. Khởi tạo git (nếu chưa có)
-git init
+# 1. Kiểm tra trạng thái và tạo commit cho bản v1.0.0
 git add -A
-git commit -m "Initial commit: website Com Tho Dai Nam v1.0.0"
+git commit -m "feat: build Ngoan Tattoo Studio static website v1.0.0"
 
-# 2. Tạo repo trên GitHub rồi kết nối
-git remote add origin https://github.com/TEN_NGUOI_DUNG/TEN_REPO.git
+# 2. Gắn remote GitHub (thay bằng URL repo của bạn)
+git remote add origin https://github.com/<TEN_TAI_KHOAN>/<TEN_REPO>.git
 git branch -M main
 git push -u origin main
 
-# 3. Tạo tag phiên bản
-git tag -a v1.0.0 -m "Release v1.0.0 - Ban giao bai tap A3"
+# 3. Gắn tag phát hành v1.0.0
+git tag -a v1.0.0 -m "Release v1.0.0 - Bai tap lon A3 FIT4014"
 git push origin v1.0.0
-
-# 4. Bật GitHub Pages
-# Vào Settings → Pages → Source: branch=main, folder=/ (root) → Save
-# Đợi 1-3 phút → URL xuất hiện dạng https://ten-nguoi-dung.github.io/ten-repo/
 ```
 
----
-
-## Kiểm tra sau Deploy
-
-| Hạng mục | Cách kiểm tra |
-|----------|-------------|
-| Trang hiển thị đúng | Mở URL công khai trên Chrome |
-| CSS và ảnh tải được | Không có lỗi 404 trong DevTools (F12 → Network) |
-| Responsive | DevTools → Toggle Device Toolbar → 375 / 768 / 1280 px |
-| Dòng phiên bản | Cuộn xuống footer, thấy "Phiên bản: v1.0.0" |
-| Tab bàn phím | Tab qua nav, focus outline nhìn thấy rõ |
+Sau khi push thành công:
+1. Vào repository trên GitHub → chọn **Settings** → **Pages**.
+2. Tại mục **Build and deployment**, chọn **Source: Deploy from a branch**.
+3. Chọn nhánh `main`, thư mục `/ (root)` → nhấn **Save**.
+4. Đợi 1–3 phút để GitHub Actions hoàn tất build; URL công khai có dạng `https://<TEN_TAI_KHOAN>.github.io/<TEN_REPO>/`.
 
 ---
 
-## Giới hạn Đã biết
+## 5. Cách kiểm tra URL khớp phiên bản / commit
 
-| Giới hạn | Mô tả |
-|----------|-------|
-| Form không gửi dữ liệu thật | Chỉ hiện `alert()` giả lập, không có backend |
-| Địa chỉ & hotline là dữ liệu mẫu | "Số 1 Phố Xốm" và "0987.654.321" không phải thật |
-| Ảnh minh họa từ Unsplash | Không phải ảnh thật của quán |
-| Không có giỏ hàng / đặt bàn thật | Ngoài phạm vi bài tập |
-| Chưa có sitemap / SEO metadata đầy đủ | Không yêu cầu trong A3 |
+1. Vào tab **Actions** trên GitHub → mở workflow **pages build and deployment** mới nhất và đối chiếu mã commit (SHA 7 ký tự đầu) với lệnh `git log -1 --oneline` trên máy.
+2. Mở URL GitHub Pages trong tab ẩn danh (hoặc nhấn `Ctrl + Shift + R` để bỏ qua cache trình duyệt).
+3. Kiểm tra cả 4 đường dẫn trên subpath:
+   - `https://<user>.github.io/<repo>/index.html`
+   - `https://<user>.github.io/<repo>/pages/portfolio.html`
+   - `https://<user>.github.io/<repo>/pages/process.html`
+   - `https://<user>.github.io/<repo>/pages/booking.html`
+4. Mở **DevTools → Network** để chắc chắn không có tài nguyên nào trả về mã lỗi `404`.
 
 ---
 
-## Rubric A3 – Đối chiếu nhanh
+## 6. Giới hạn đã biết
 
-| Tiêu chí | File minh chứng |
-|----------|---------------|
-| TC1a: Phân tích yêu cầu | `docs/requirements.md` |
-| TC1b: Thiết kế có lý do | `docs/design-decisions.md`, `docs/requirements.md` §4 |
-| TC2a: Wireframe | `docs/wireframes.md` |
-| TC2b: Cấu trúc mã nguồn | Thư mục dự án này, `css/style.css` |
-| TC3a: HTML5/CSS3 | `index.html`, `css/style.css` |
-| TC3b: Deploy GitHub Pages | URL ở trên, tag `v1.0.0` |
-| TC4a: Kiểm thử | `docs/test-report.md` |
-| TC4b: Sửa lỗi | `docs/test-report.md` §Kết quả Sau Sửa |
-| TC5: Tài liệu bàn giao | `README.md`, `RELEASE_NOTES.md`, `AI_LOG.md` |
-| TC6a: Demo | `docs/BAO_CAO_A3.md` §Mục 6 |
-| TC6b: Phản biện | `docs/BAO_CAO_A3.md` §Mục 6 |
-| TC7: Nguồn & trách nhiệm | `docs/SOURCES.md`, `AI_LOG.md` |
+- Website là ứng dụng tĩnh thuần HTML5/CSS3/JS: form đặt lịch chỉ kiểm tra hợp lệ phía trình duyệt và hiển thị thông báo xác nhận mẫu, chưa lưu vào cơ sở dữ liệu hay gửi email thật.
+- Địa chỉ studio (`Ngõ 14 Hàng Bún, Hà Nội`), số điện thoại (`0912.345.678`) và email (`lienhe@ngoanstudio.vn`) là dữ liệu minh họa cho bài tập lớn.
+- Hình ảnh tác phẩm sử dụng đồ họa vector SVG tự thiết kế để đảm bảo tải nhanh, sắc nét ở mọi độ phân giải và không phụ thuộc liên kết ảnh bên ngoài.

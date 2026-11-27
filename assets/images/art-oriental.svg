@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Tác phẩm Á Đông với mây vờn và triện son">
+  <rect width="600" height="450" fill="#1e1b18"/>
+  <path d="M140 270 Q190 195 260 225 Q310 150 385 190 Q445 160 475 225" fill="none" stroke="#faf7f2" stroke-width="6" stroke-linecap="round"/>
+  <path d="M165 305 Q225 255 290 280 Q355 235 445 275" fill="none" stroke="#b33a2b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="300" cy="145" r="32" fill="#b33a2b"/>
+  <rect x="260" y="325" width="80" height="30" rx="15" fill="none" stroke="#d2cac0" stroke-width="2"/>
+</svg>

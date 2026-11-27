@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" role="img" aria-label="Wireframe giao diện màn hình rộng Desktop của website Ngoạn Studio">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .frame { fill: #ffffff; stroke: #2c2c2c; stroke-width: 2; }
+      .box { fill: #f6f5f3; stroke: #8a8a8a; stroke-width: 1.5; }
+      .box-dark { fill: #e9e6e1; stroke: #666666; stroke-width: 1.5; }
+      .box-alt { fill: #efeae2; stroke: #999999; stroke-width: 1.5; }
+      .cross { stroke: #b5b0a8; stroke-width: 1.5; }
+      .btn { fill: #ffffff; stroke: #2c2c2c; stroke-width: 1.5; rx: 4; }
+      .btn-solid { fill: #2c2c2c; stroke: #2c2c2c; stroke-width: 1.5; rx: 4; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #1a1816; }
+      .h1 { font-family: "Segoe UI", Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #1a1816; }
+      .h2 { font-family: "Segoe UI", Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #1a1816; }
+      .h3 { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #1a1816; }
+      .text { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #4a4642; }
+      .text-sm { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; fill: #5c5752; }
+      .text-w { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #ffffff; }
+      .anno { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #2c2c2c; }
+      .anno-line { stroke: #555555; stroke-width: 1.2; fill: none; }
+      .caption { font-family: "Times New Roman", serif; font-size: 17px; font-style: italic; fill: #1a1816; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="920" class="bg"/>
+
+  <!-- Nhãn trên cùng -->
+  <text x="190" y="34" class="title">Desktop (Màn hình rộng ≥ 1200px)</text>
+
+  <!-- Khung trình duyệt chính -->
+  <rect x="190" y="48" width="800" height="815" class="frame"/>
+
+  <!-- 1. STICKY HEADER BAR -->
+  <rect x="190" y="48" width="800" height="52" class="box"/>
+  <rect x="215" y="61" width="26" height="26" rx="4" fill="#2c2c2c"/>
+  <text x="228" y="79" text-anchor="middle" class="text-w">N</text>
+  <text x="250" y="79" class="h3">Ngoạn Studio</text>
+  <text x="615" y="79" class="text">Trang chủ  |  Tác phẩm  |  Quy trình &amp; Bảng giá</text>
+  <rect x="895" y="61" width="76" height="26" class="btn-solid"/>
+  <text x="933" y="78" text-anchor="middle" class="text-w">Đặt lịch</text>
+
+  <!-- Chú thích phải: STICKY HEADER -->
+  <path d="M 995 52 L 1005 52 L 1005 96 L 995 96 M 1005 74 L 1020 74" class="anno-line"/>
+  <text x="1026" y="78" class="anno">STICKY HEADER BAR</text>
+
+  <!-- 2. HERO BANNER -->
+  <rect x="190" y="100" width="800" height="205" class="box-dark"/>
+  <text x="220" y="132" class="text-sm">TATTOO ATELIER · HÀ NỘI</text>
+  <text x="220" y="160" class="h1">Mỗi đường kim là một dấu ấn tĩnh lặng</text>
+  <text x="220" y="184" class="text">Phác thảo độc bản từ câu chuyện của bạn — nét mảnh</text>
+  <text x="220" y="201" class="text">đương đại, tinh thần Á Đông và quy chuẩn vô trùng y tế.</text>
+  <rect x="220" y="216" width="136" height="30" class="btn-solid"/>
+  <text x="288" y="235" text-anchor="middle" class="text-w">Khám phá tác phẩm</text>
+  <rect x="366" y="216" width="118" height="30" class="btn"/>
+  <text x="425" y="235" text-anchor="middle" class="h3">Đặt lịch tư vấn</text>
+  <line x1="220" y1="258" x2="610" y2="258" stroke="#b5b0a8" stroke-width="1"/>
+  <text x="220" y="278" class="h3">100%</text><text x="220" y="293" class="text-sm">Kim dùng 1 lần</text>
+  <text x="355" y="278" class="h3">1:1</text><text x="355" y="293" class="text-sm">Thiết kế riêng</text>
+  <text x="485" y="278" class="h3">06+ năm</text><text x="485" y="293" class="text-sm">Kinh nghiệm</text>
+
+  <!-- Placeholder ảnh Hero -->
+  <rect x="645" y="122" width="320" height="162" class="bg" stroke="#666" stroke-width="1.5"/>
+  <line x1="645" y1="122" x2="965" y2="284" class="cross"/>
+  <line x1="965" y1="122" x2="645" y2="284" class="cross"/>
+  <text x="805" y="208" text-anchor="middle" class="h3">[ Ảnh hero-ink.svg ]</text>
+
+  <!-- Chú thích phải: HERO BANNER -->
+  <path d="M 995 106 L 1005 106 L 1005 299 L 995 299 M 1005 202 L 1020 202" class="anno-line"/>
+  <text x="1026" y="206" class="anno">HERO BANNER</text>
+
+  <!-- 3. TÁC PHẨM NỔI BẬT (R1) -->
+  <rect x="190" y="305" width="800" height="215" class="bg" stroke="#8a8a8a" stroke-width="1.2"/>
+  <text x="220" y="334" class="h2">Phong cách &amp; Tác phẩm nổi bật (R1)</text>
+  <text x="640" y="334" class="text-sm">Lưới 3 cột tự co giãn (CSS Grid)</text>
+
+  <!-- Card 1 -->
+  <rect x="220" y="348" width="235" height="156" class="box"/>
+  <rect x="230" y="356" width="215" height="72" class="bg" stroke="#999"/>
+  <line x1="230" y1="356" x2="445" y2="428" class="cross"/>
+  <line x1="445" y1="356" x2="230" y2="428" class="cross"/>
+  <text x="232" y="446" class="h3">Hạc Trắng &amp; Nhật Nguyệt</text>
+  <text x="232" y="463" class="text-sm">Fine-line · ~2 giờ thực hiện</text>
+  <text x="232" y="490" class="h3">Từ 1.200.000đ</text>
+  <text x="370" y="490" class="text-sm" text-decoration="underline">Xem danh mục</text>
+
+  <!-- Card 2 -->
+  <rect x="472" y="348" width="235" height="156" class="box"/>
+  <rect x="482" y="356" width="215" height="72" class="bg" stroke="#999"/>
+  <line x1="482" y1="356" x2="697" y2="428" class="cross"/>
+  <line x1="697" y1="356" x2="482" y2="428" class="cross"/>
+  <text x="484" y="446" class="h3">Thủy Ba &amp; Ngư</text>
+  <text x="484" y="463" class="text-sm">Blackwork · ~3–4 giờ</text>
+  <text x="484" y="490" class="h3">Từ 2.400.000đ</text>
+  <text x="622" y="490" class="text-sm" text-decoration="underline">Xem danh mục</text>
+
+  <!-- Card 3 -->
+  <rect x="724" y="348" width="235" height="156" class="box"/>
+  <rect x="734" y="356" width="215" height="72" class="bg" stroke="#999"/>
+  <line x1="734" y1="356" x2="949" y2="428" class="cross"/>
+  <line x1="949" y1="356" x2="734" y2="428" class="cross"/>
+  <text x="736" y="446" class="h3">Vân Sơn Triện Son</text>
+  <text x="736" y="463" class="text-sm">Á Đông · ~4–5 giờ</text>
+  <text x="736" y="490" class="h3">Từ 2.800.000đ</text>
+  <text x="874" y="490" class="text-sm" text-decoration="underline">Xem danh mục</text>
+
+  <!-- Chú thích trái: TÁC PHẨM NỔI BẬT -->
+  <path d="M 185 310 L 175 310 L 175 514 L 185 514 M 175 412 L 160 412" class="anno-line"/>
+  <text x="154" y="408" text-anchor="end" class="anno">TÁC PHẨM</text>
+  <text x="154" y="425" text-anchor="end" class="anno">NỔI BẬT (R1)</text>
+
+  <!-- 4. QUY TRÌNH & CAM KẾT (R2) -->
+  <rect x="190" y="520" width="800" height="150" class="box-alt"/>
+  <text x="220" y="546" class="h2">Quy trình &amp; Cam kết vệ sinh (R2)</text>
+
+  <rect x="220" y="558" width="175" height="74" class="bg" stroke="#999"/>
+  <text x="230" y="578" class="h3">1. Lắng nghe &amp; Phác thảo</text>
+  <text x="230" y="596" class="text-sm">Bản vẽ 1:1 theo câu chuyện</text>
+
+  <rect x="408" y="558" width="175" height="74" class="bg" stroke="#999"/>
+  <text x="418" y="578" class="h3">2. Căn tỷ lệ trực tiếp</text>
+  <text x="418" y="596" class="text-sm">Ướm giấy scan lên da</text>
+
+  <rect x="596" y="558" width="175" height="74" class="bg" stroke="#999"/>
+  <text x="606" y="578" class="h3">3. Vô trùng chuẩn y tế</text>
+  <text x="606" y="596" class="text-sm">Kim mới nguyên seal 100%</text>
+
+  <rect x="784" y="558" width="175" height="74" class="bg" stroke="#999"/>
+  <text x="794" y="578" class="h3">4. Chăm sóc &amp; Bảo hành</text>
+  <text x="794" y="596" class="text-sm">Dặm nét miễn phí 60 ngày</text>
+
+  <rect x="220" y="640" width="225" height="22" class="btn"/>
+  <text x="332" y="655" text-anchor="middle" class="text-sm">Xem chi tiết quy trình &amp; bảng giá</text>
+
+  <!-- Chú thích trái: QUY TRÌNH -->
+  <path d="M 185 526 L 175 526 L 175 664 L 185 664 M 175 595 L 160 595" class="anno-line"/>
+  <text x="154" y="591" text-anchor="end" class="anno">QUY TRÌNH</text>
+  <text x="154" y="608" text-anchor="end" class="anno">&amp; CAM KẾT (R2)</text>
+
+  <!-- 5. KÊU GỌI ĐẶT LỊCH (R3) -->
+  <rect x="190" y="670" width="800" height="110" class="box-dark"/>
+  <text x="220" y="700" class="h2">Sẵn sàng cho hình xăm tiếp theo?</text>
+  <text x="220" y="722" class="text">Gửi ý tưởng phác thảo và khung giờ mong muốn.</text>
+  <text x="220" y="740" class="text">Studio tiếp nhận theo lịch hẹn riêng tư.</text>
+
+  <rect x="580" y="684" width="380" height="84" class="bg" stroke="#666"/>
+  <text x="596" y="704" class="h3">Thông tin tiếp nhận nhanh</text>
+  <text x="596" y="722" class="text-sm">Địa chỉ: Ngõ 14 Hàng Bún, Hà Nội · 10:00–20:30</text>
+  <rect x="596" y="732" width="150" height="26" class="btn-solid"/>
+  <text x="671" y="749" text-anchor="middle" class="text-w">Đi tới form đặt lịch</text>
+
+  <!-- Chú thích phải: ĐẶT LỊCH -->
+  <path d="M 995 676 L 1005 676 L 1005 774 L 995 774 M 1005 725 L 1020 725" class="anno-line"/>
+  <text x="1026" y="729" class="anno">LIÊN HỆ / ĐẶT LỊCH (R3)</text>
+
+  <!-- 6. FOOTER -->
+  <rect x="190" y="780" width="800" height="83" fill="#2c2c2c"/>
+  <text x="220" y="805" class="text-w">Ngoạn Tattoo Studio</text>
+  <text x="220" y="823" class="text-sm" fill="#d0d0d0">Nghệ thuật xăm hình thủ công</text>
+  <text x="480" y="805" class="text-w">Điều hướng</text>
+  <text x="480" y="823" class="text-sm" fill="#d0d0d0">Trang chủ · Tác phẩm · Quy trình · Đặt lịch</text>
+  <text x="760" y="805" class="text-w">Liên hệ mẫu</text>
+  <text x="760" y="823" class="text-sm" fill="#d0d0d0">0912.345.678 · lienhe@ngoanstudio.vn</text>
+  <text x="590" y="852" text-anchor="middle" class="text-sm" fill="#c0c0c0">© 2026 Ngoạn Tattoo Studio · Bài tập lớn A3 – FIT4014 (ĐH Đại Nam)</text>
+
+  <!-- Chú thích trái: FOOTER -->
+  <path d="M 185 785 L 175 785 L 175 858 L 185 858 M 175 822 L 160 822" class="anno-line"/>
+  <text x="154" y="826" text-anchor="end" class="anno">FOOTER</text>
+
+  <!-- Chú thích hình -->
+  <text x="590" y="896" text-anchor="middle" class="caption">Hình 2.1. Wireframe giao diện màn hình rộng – Desktop (Ngoạn Studio)</text>
+</svg>

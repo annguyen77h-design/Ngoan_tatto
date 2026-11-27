@@ -1,149 +1,264 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cơm Thố Đại Nam - Cơm thố nóng hổi, đậm vị quê nhà, giá sinh viên từ 25.000đ tại Hà Đông, Hà Nội.">
-    <title>Cơm Thố Đại Nam - Ngon Bổ Rẻ</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ngoạn — Studio nghệ thuật xăm hình thủ công tại Hà Nội. Chuyên Fine-line, Blackwork, Á Đông và thiết kế hình xăm độc bản theo câu chuyện cá nhân.">
+  <title>Trang chủ | Ngoạn — Nghệ Thuật Xăm Hình</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 <body>
-    <!-- Thanh điều hướng -->
-    <header class="header">
-        <div class="container nav-container">
-            <a href="#home" class="logo">🍚 CƠM THỐ ĐẠI NAM</a>
-            <nav class="nav" aria-label="Điều hướng chính">
-                <a href="#home">Trang chủ</a>
-                <a href="#menu">Thực đơn</a>
-                <a href="#about">Giới thiệu</a>
-                <a href="#contact">Liên hệ</a>
-            </nav>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="logo-seal" aria-hidden="true">N</span>
+        <span>Ngoạn Studio</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+          <li><a href="pages/portfolio.html">Tác phẩm</a></li>
+          <li><a href="pages/process.html">Quy trình &amp; Bảng giá</a></li>
+          <li><a class="nav-cta" href="pages/booking.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Tattoo Atelier · Hà Nội</span>
+          <h1>Mỗi đường kim là một dấu ấn tĩnh lặng</h1>
+          <p>
+            Tại <strong>Ngoạn</strong>, mỗi hình xăm được phác thảo độc bản từ câu chuyện của chính bạn — kết hợp tinh thần mực tàu Á Đông, nét mảnh đương đại và quy chuẩn vô trùng y tế.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="pages/portfolio.html">Khám phá tác phẩm</a>
+            <a class="btn btn--light" href="pages/booking.html">Đặt lịch tư vấn</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Thông số nổi bật">
+            <div>
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Kim &amp; mực dùng một lần</span>
+            </div>
+            <div>
+              <span class="stat-value">1:1</span>
+              <span class="stat-label">Thiết kế riêng theo cơ địa</span>
+            </div>
+            <div>
+              <span class="stat-value">06+ năm</span>
+              <span class="stat-label">Kinh nghiệm nghệ sĩ chính</span>
+            </div>
+          </div>
         </div>
-    </header>
 
-    <main>
-        <!-- Banner chính -->
-        <section id="home" class="hero">
-            <div class="container hero-content">
-                <h1>Cơm Thố Nóng Hổi – Đậm Vị Quê Nhà</h1>
-                <p>Phục vụ tận tâm cho sinh viên với mức giá cực kỳ hạt dẻ chỉ từ 25.000đ!</p>
-                <a href="#menu" class="btn">Xem Thực Đơn Ngay</a>
+        <div class="hero-visual">
+          <img
+            src="assets/images/hero-ink.svg"
+            alt="Minh họa nghệ thuật xăm hình Ngoạn với nét mực tàu và triện đỏ"
+            width="800"
+            height="600"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Danh mục tiêu biểu</span>
+            <h2>Phong cách &amp; Tác phẩm nổi bật</h2>
+          </div>
+          <p>Tuyển chọn các phong cách thế mạnh tại Ngoạn. Bấm vào từng mục để xem chi tiết thời lượng và mức giá tham khảo.</p>
+        </div>
+
+        <div class="grid-cards">
+          <article class="card">
+            <img
+              src="assets/images/art-fineline.svg"
+              alt="Tác phẩm Fine-line nét mảnh hình chim hạc và mặt trời"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Fine-line</span>
+                <span>~ 2 giờ thực hiện</span>
+              </div>
+              <h3>Hạc Trắng &amp; Nhật Nguyệt</h3>
+              <p>Đường nét mảnh 3RL thanh thoát, phù hợp vị trí cổ tay, xương quai xanh hoặc bắp tay trong.</p>
+              <div class="card-footer">
+                <span class="price-tag">Từ 1.200.000đ</span>
+                <a href="pages/portfolio.html">Xem danh mục</a>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <!-- Thực đơn -->
-        <section id="menu" class="menu-section">
-            <div class="container">
-                <h2 class="section-title">Thực Đơn Nổi Bật</h2>
-                <div class="menu-grid">
-                    <article class="menu-card">
-                        <img src="images/ga-nuong.jpg" alt="Cơm thố gà nướng mật ong, gà đùi vàng óng trên nền cơm trắng" loading="lazy">
-                        <div class="card-body">
-                            <h3>Cơm Thố Gà Nướng Mật Ong</h3>
-                            <p>Gà đùi nướng mật ong thơm lừng ăn kèm cơm cháy giòn rụm và dưa góp.</p>
-                            <span class="price" aria-label="Giá: 35.000 đồng">35.000đ</span>
-                        </div>
-                    </article>
-                    <article class="menu-card">
-                        <img src="images/xa-xiu.jpg" alt="Cơm thố thịt xá xíu màu đỏ hồng, kèm trứng ốp la" loading="lazy">
-                        <div class="card-body">
-                            <h3>Cơm Thố Thịt Xá Xíu</h3>
-                            <p>Thịt xá xíu mềm ngọt chuẩn vị truyền thống, kèm trứng ốp la và canh rau.</p>
-                            <span class="price" aria-label="Giá: 30.000 đồng">30.000đ</span>
-                        </div>
-                    </article>
-                    <article class="menu-card">
-                        <img src="images/bo-xao.jpg" alt="Cơm thố bò xào tiêu đen, thịt bò tươi màu nâu đậm trên đĩa" loading="lazy">
-                        <div class="card-body">
-                            <h3>Cơm Thố Bò Xào Tiêu Đen</h3>
-                            <p>Thịt bò tươi xào sốt tiêu đen đậm đà, đầy đủ dinh dưỡng cho buổi học.</p>
-                            <span class="price" aria-label="Giá: 40.000 đồng">40.000đ</span>
-                        </div>
-                    </article>
-                    <article class="menu-card">
-                        <img src="images/suon-nuong.jpg" alt="Cơm thố sườn nướng than hoa, miếng sườn vàng nâu hấp dẫn" loading="lazy">
-                        <div class="card-body">
-                            <h3>Cơm Thố Sườn Nướng</h3>
-                            <p>Sườn cốt lết tẩm ướp gia vị đậm đà, nướng than hoa thơm phức.</p>
-                            <span class="price" aria-label="Giá: 35.000 đồng">35.000đ</span>
-                        </div>
-                    </article>
-                </div>
+          <article class="card">
+            <img
+              src="assets/images/art-blackwork.svg"
+              alt="Tác phẩm Blackwork sóng nước và cá chép mực đen"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Blackwork</span>
+                <span>~ 3–4 giờ</span>
+              </div>
+              <h3>Thủy Ba &amp; Ngư</h3>
+              <p>Mảng đen đậm tương phản cao kết hợp nét khắc gỗ, tạo chiều sâu vững chãi trên cẳng tay hoặc bắp chân.</p>
+              <div class="card-footer">
+                <span class="price-tag">Từ 2.400.000đ</span>
+                <a href="pages/portfolio.html">Xem danh mục</a>
+              </div>
             </div>
-        </section>
+          </article>
 
-        <!-- Giới thiệu -->
-        <section id="about" class="about-section">
-            <div class="container about-content">
-                <h2 class="section-title">Về Quán Cơm Thố Đại Nam</h2>
-                <p>Được thành lập với mong muốn mang đến những bữa ăn nóng hổi, đảm bảo vệ sinh an toàn thực phẩm và phù hợp với túi tiền của các bạn sinh viên. Gạo dẻo thơm được nấu trực tiếp trong thố đất giữ nhiệt lâu, kết hợp cùng các món mặn chế biến mới mỗi ngày.</p>
+          <article class="card">
+            <img
+              src="assets/images/art-oriental.svg"
+              alt="Tác phẩm Á Đông với mây vờn và triện son"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Á Đông</span>
+                <span>~ 4–5 giờ</span>
+              </div>
+              <h3>Vân Sơn Triện Son</h3>
+              <p>Cảm hứng tranh dân gian và mực tàu, điểm nhấn sắc đỏ chu sa bền màu theo thời gian.</p>
+              <div class="card-footer">
+                <span class="price-tag">Từ 2.800.000đ</span>
+                <a href="pages/portfolio.html">Xem danh mục</a>
+              </div>
             </div>
-        </section>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- Liên hệ -->
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <h2 class="section-title">Liên Hệ &amp; Đặt Bàn</h2>
-                <div class="contact-wrapper">
-                    <div class="contact-info">
-                        <h3>Thông tin quán</h3>
-                        <p><strong>Địa chỉ:</strong> Số 1 Phố Xốm, Phú Lãm, Hà Đông, Hà Nội</p>
-                        <p><strong>Giờ mở cửa:</strong> 09:00 – 21:30 (Tất cả các ngày trong tuần)</p>
-                        <p><strong>Hotline:</strong> <a href="tel:0987654321" class="phone-link">0987.654.321</a></p>
-                        <p class="contact-note">⚠️ Địa chỉ và hotline là dữ liệu mẫu cho bài tập.</p>
-                    </div>
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">An tâm tuyệt đối</span>
+            <h2>Quy trình &amp; Cam kết vệ sinh</h2>
+          </div>
+          <p>Mọi buổi xăm đều tuân thủ quy trình 5 bước khép kín, tách biệt phòng tư vấn và phòng thực hiện.</p>
+        </div>
 
-                    <!-- GĐ3 L2 fix: Thêm <label for> và id cho mọi trường -->
-                    <form
-                        class="contact-form"
-                        onsubmit="alert('Cảm ơn bạn đã gửi thông tin! Quán sẽ liên hệ lại sớm.'); return false;"
-                        aria-label="Form đặt bàn"
-                        novalidate
-                    >
-                        <div class="form-group">
-                            <label for="full-name">Họ và tên <span class="required-mark" aria-hidden="true">*</span></label>
-                            <input
-                                type="text"
-                                id="full-name"
-                                name="full-name"
-                                placeholder="Nguyễn Văn A"
-                                required
-                                autocomplete="name"
-                            >
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Số điện thoại <span class="required-mark" aria-hidden="true">*</span></label>
-                            <input
-                                type="tel"
-                                id="phone"
-                                name="phone"
-                                placeholder="09xx.xxx.xxx"
-                                required
-                                autocomplete="tel"
-                                pattern="[0-9\.\-\+\s]{9,15}"
-                            >
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Ghi chú món ăn hoặc lời nhắn <span class="required-mark" aria-hidden="true">*</span></label>
-                            <textarea
-                                id="message"
-                                name="message"
-                                rows="4"
-                                placeholder="VD: Đặt 2 cơm gà, 1 cơm sườn, đến lúc 11:30..."
-                                required
-                            ></textarea>
-                        </div>
-                        <button type="submit" class="btn">Gửi Thông Tin</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
+        <ol class="process-list">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <h3>Lắng nghe &amp; Phác thảo</h3>
+            <p>Trao đổi ý tưởng, vị trí cơ thể và sắc tố da để lên bản vẽ 1:1 không trùng lặp.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <h3>Căn tỷ lệ trực tiếp</h3>
+            <p>In giấy scan và ướm thử lên vùng da thực tế để đảm bảo hài hòa theo chuyển động cơ.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <h3>Vô trùng chuẩn y tế</h3>
+            <p>Khui kim mới trước mặt khách, bọc màng bảo vệ toàn bộ máy và bề mặt tiếp xúc.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">4</span>
+            <h3>Chăm sóc &amp; Bảo hành</h3>
+            <p>Hướng dẫn chi tiết 14 ngày phục hồi và dặm nét miễn phí trong 60 ngày đầu.</p>
+          </li>
+        </ol>
 
-    <!-- Chân trang -->
-    <footer class="footer">
-        <p>&copy; 2026 Cơm Thố Đại Nam – Bài tập lớn học phần FIT4014</p>
-        <p class="footer-version">Phiên bản: v1.0.0</p>
-    </footer>
+        <div class="btn-group" style="margin-block-start: 2rem;">
+          <a class="btn btn--secondary" href="pages/process.html">Xem chi tiết quy trình &amp; bảng giá</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container grid-two">
+        <div>
+          <span class="eyebrow" style="color: #f4a498;">Đặt lịch hẹn</span>
+          <h2>Sẵn sàng cho hình xăm đầu tiên hoặc tác phẩm tiếp theo?</h2>
+          <p style="color: var(--color-text-muted-on-dark);">
+            Gửi ý tưởng phác thảo và khung thời gian bạn mong muốn. Studio tiếp nhận khách theo lịch hẹn để đảm bảo sự riêng tư và tập trung tối đa cho mỗi phiên làm việc.
+          </p>
+        </div>
+        <div class="info-panel" style="background-color: var(--color-ink-surface); border-color: rgb(255 255 255 / 0.16); color: var(--color-text-on-dark);">
+          <h3>Thông tin tiếp nhận nhanh</h3>
+          <p style="color: var(--color-text-muted-on-dark);">
+            <strong>Địa chỉ:</strong> Ngõ 14 Hàng Bún, Ba Đình, Hà Nội (Dữ liệu mẫu)<br>
+            <strong>Giờ mở cửa:</strong> 10:00 – 20:30 (Thứ 3 – Chủ nhật)<br>
+            <strong>Hotline:</strong> 0912.345.678
+          </p>
+          <a class="btn btn--primary" href="pages/booking.html">Đi tới form đặt lịch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Ngoạn Tattoo Studio</h2>
+          <p>Không gian nghệ thuật xăm hình thủ công đề cao sự tĩnh lặng, tinh tế và an toàn y tế.</p>
+        </div>
+        <div>
+          <h3>Điều hướng</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="pages/portfolio.html">Danh mục tác phẩm</a></li>
+            <li><a href="pages/process.html">Quy trình &amp; Bảng giá</a></li>
+            <li><a href="pages/booking.html">Liên hệ &amp; Đặt lịch</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Liên hệ mẫu</h3>
+          <ul class="footer-links">
+            <li>Địa chỉ: Ngõ 14 Hàng Bún, Hà Nội</li>
+            <li>Giờ làm việc: 10:00 – 20:30 (Nghỉ Thứ 2)</li>
+            <li><a href="tel:0912345678">Điện thoại: 0912.345.678</a></li>
+            <li><a href="mailto:lienhe@ngoanstudio.vn">Email: lienhe@ngoanstudio.vn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ngoạn Tattoo Studio · Bài tập lớn A3 – FIT4014 (ĐH Đại Nam)</span>
+        <span>Website tĩnh HTML5 &amp; CSS3 thuần</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

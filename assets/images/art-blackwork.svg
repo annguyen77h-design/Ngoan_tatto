@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Tác phẩm Blackwork sóng nước và cá chép mực đen">
+  <rect width="600" height="450" fill="#f2ece3"/>
+  <circle cx="300" cy="225" r="145" fill="#181615"/>
+  <path d="M180 260 Q240 200 300 245 T420 220" fill="none" stroke="#faf7f2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M195 295 Q255 245 315 280 T415 260" fill="none" stroke="#d2cac0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M240 165 C285 125, 355 135, 375 185 C345 205, 290 195, 240 165 Z" fill="#b33a2b"/>
+  <circle cx="345" cy="168" r="5" fill="#faf7f2"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Tác phẩm Fine-line nét mảnh hình chim hạc và mặt trời">
+  <rect width="600" height="450" fill="#faf7f2"/>
+  <circle cx="360" cy="145" r="54" fill="#f9ebe8" stroke="#b33a2b" stroke-width="2"/>
+  <path d="M180 310 C235 280, 275 230, 315 170 L355 155" fill="none" stroke="#1a1816" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M265 240 C215 190, 180 175, 145 195 C195 215, 225 245, 255 265" fill="none" stroke="#1a1816" stroke-width="2"/>
+  <path d="M295 225 C340 235, 390 250, 440 285 C385 275, 335 260, 285 250" fill="none" stroke="#1a1816" stroke-width="2"/>
+  <line x1="270" y1="275" x2="260" y2="355" stroke="#1a1816" stroke-width="2"/>
+  <line x1="292" y1="270" x2="292" y2="355" stroke="#1a1816" stroke-width="2"/>
+</svg>

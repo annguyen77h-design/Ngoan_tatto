@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Tác phẩm Hình học mandala cân đối">
+  <rect width="600" height="450" fill="#faf7f2"/>
+  <g transform="translate(300 225)" fill="none" stroke="#1a1816" stroke-width="2">
+    <circle r="130"/>
+    <circle r="92" stroke="#b33a2b"/>
+    <circle r="48"/>
+    <polygon points="0,-130 112,65 -112,65"/>
+    <polygon points="0,130 112,-65 -112,-65"/>
+    <line x1="-155" y1="0" x2="155" y2="0"/>
+    <line x1="0" y1="-155" x2="0" y2="155"/>
+  </g>
+</svg>

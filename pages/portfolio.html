@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Danh mục tác phẩm xăm hình tại Ngoạn Studio: Fine-line, Blackwork, Á Đông, Botanical, Hình học và Minimalist.">
+  <title>Tác phẩm | Ngoạn — Nghệ Thuật Xăm Hình</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../index.html">
+        <span class="logo-seal" aria-hidden="true">N</span>
+        <span>Ngoạn Studio</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span>Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="../index.html">Trang chủ</a></li>
+          <li><a href="portfolio.html" aria-current="page">Tác phẩm</a></li>
+          <li><a href="process.html">Quy trình &amp; Bảng giá</a></li>
+          <li><a class="nav-cta" href="booking.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Portfolio Studio</span>
+        <h1>Danh mục tác phẩm &amp; Phong cách</h1>
+        <p>Chọn bộ lọc theo phong cách để xem nhanh kích thước, thời gian thực hiện và mức chi phí tham khảo cho từng dòng thiết kế.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Lọc tác phẩm theo phong cách">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Tất cả (6)</button>
+          <button class="filter-btn" type="button" data-filter="fineline" aria-pressed="false">Fine-line</button>
+          <button class="filter-btn" type="button" data-filter="blackwork" aria-pressed="false">Blackwork</button>
+          <button class="filter-btn" type="button" data-filter="oriental" aria-pressed="false">Á Đông</button>
+          <button class="filter-btn" type="button" data-filter="botanical" aria-pressed="false">Botanical</button>
+          <button class="filter-btn" type="button" data-filter="geometric" aria-pressed="false">Hình học</button>
+        </div>
+
+        <p id="filter-status" class="visually-hidden" aria-live="polite">Đang hiển thị 6 tác phẩm.</p>
+
+        <div class="grid-cards">
+          <article class="card" data-style="fineline">
+            <img
+              src="../assets/images/art-fineline.svg"
+              alt="Tác phẩm Fine-line nét mảnh hình chim hạc và mặt trời"
+              width="600"
+              height="450"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Fine-line</span>
+                <span>Kích thước: 8–12 cm</span>
+              </div>
+              <h2>Hạc Trắng &amp; Nhật Nguyệt</h2>
+              <p>Sử dụng kim 3RL cho độ mảnh sắc sảo, tôn đường nét thanh thoát ở cổ tay, vai hoặc xương quai xanh.</p>
+              <div class="card-footer">
+                <span class="price-tag">1.200.000đ – 1.800.000đ</span>
+                <a href="booking.html">Đặt mẫu này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-style="blackwork">
+            <img
+              src="../assets/images/art-blackwork.svg"
+              alt="Tác phẩm Blackwork sóng nước và cá chép mực đen"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Blackwork</span>
+                <span>Kích thước: 15–20 cm</span>
+              </div>
+              <h2>Thủy Ba &amp; Ngư</h2>
+              <p>Mảng đen đặc kết hợp kỹ thuật chấm hạt (dotwork) tạo nhịp sóng chuyển động tự nhiên trên cẳng tay.</p>
+              <div class="card-footer">
+                <span class="price-tag">2.400.000đ – 3.500.000đ</span>
+                <a href="booking.html">Đặt mẫu này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-style="oriental">
+            <img
+              src="../assets/images/art-oriental.svg"
+              alt="Tác phẩm Á Đông với mây vờn và triện son"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Á Đông</span>
+                <span>Kích thước: 16–22 cm</span>
+              </div>
+              <h2>Vân Sơn Triện Son</h2>
+              <p>Bố cục mây cuộn truyền thống kết hợp dấu triện đỏ chu sa, giữ độ tương phản rõ sau khi lành.</p>
+              <div class="card-footer">
+                <span class="price-tag">2.800.000đ – 4.200.000đ</span>
+                <a href="booking.html">Đặt mẫu này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-style="botanical">
+            <img
+              src="../assets/images/art-botanical.svg"
+              alt="Tác phẩm Botanical nhành trúc và hoa mai nét mực"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Botanical</span>
+                <span>Kích thước: 12–18 cm</span>
+              </div>
+              <h2>Trúc Mai Tứ Quý</h2>
+              <p>Mô phỏng nét bút lông thủy mặc trên giấy dó, ôm theo đường cong mạn sườn hoặc bắp tay.</p>
+              <div class="card-footer">
+                <span class="price-tag">1.800.000đ – 2.600.000đ</span>
+                <a href="booking.html">Đặt mẫu này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-style="geometric">
+            <img
+              src="../assets/images/art-geometric.svg"
+              alt="Tác phẩm Hình học mandala cân đối"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Hình học</span>
+                <span>Kích thước: 12–15 cm</span>
+              </div>
+              <h2>Mandala Cân Bằng</h2>
+              <p>Cấu trúc đối xứng chuẩn xác từng milimet, phù hợp vị trí giữa lưng, ngực hoặc cẳng tay.</p>
+              <div class="card-footer">
+                <span class="price-tag">2.000.000đ – 3.000.000đ</span>
+                <a href="booking.html">Đặt mẫu này</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-style="fineline">
+            <img
+              src="../assets/images/art-minimal.svg"
+              alt="Tác phẩm Minimalist trăng khuyết và đường chân trời"
+              width="600"
+              height="450"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="badge">Fine-line</span>
+                <span>Kích thước: 5–8 cm</span>
+              </div>
+              <h2>Nguyệt Tĩnh Mini</h2>
+              <p>Thiết kế tối giản cho người xăm lần đầu, thời gian thực hiện nhanh khoảng 45–60 phút.</p>
+              <div class="card-footer">
+                <span class="price-tag">800.000đ – 1.200.000đ</span>
+                <a href="booking.html">Đặt mẫu này</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Ngoạn Tattoo Studio</h2>
+          <p>Không gian nghệ thuật xăm hình thủ công đề cao sự tĩnh lặng, tinh tế và an toàn y tế.</p>
+        </div>
+        <div>
+          <h3>Điều hướng</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li><a href="portfolio.html">Danh mục tác phẩm</a></li>
+            <li><a href="process.html">Quy trình &amp; Bảng giá</a></li>
+            <li><a href="booking.html">Liên hệ &amp; Đặt lịch</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Liên hệ mẫu</h3>
+          <ul class="footer-links">
+            <li>Địa chỉ: Ngõ 14 Hàng Bún, Hà Nội</li>
+            <li>Giờ làm việc: 10:00 – 20:30 (Nghỉ Thứ 2)</li>
+            <li><a href="tel:0912345678">Điện thoại: 0912.345.678</a></li>
+            <li><a href="mailto:lienhe@ngoanstudio.vn">Email: lienhe@ngoanstudio.vn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ngoạn Tattoo Studio · Bài tập lớn A3 – FIT4014 (ĐH Đại Nam)</span>
+        <span>Website tĩnh HTML5 &amp; CSS3 thuần</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
